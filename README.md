@@ -137,12 +137,6 @@ frontend/      app/ (login, register, (app)/dashboard|users|projects|tasks|profi
 start.sh  stop.sh  docker-compose.yml  .env.example  docs/
 ```
 
-## Submission checklist
-- [x] Frontend + backend source, collection design (above), `.env.example`, `requirements.txt`, `package.json` + lockfile, `start.sh`/`stop.sh`, Swagger at `/docs`, tests + results (`docs/test-results.txt`)
-- [ ] Push to GitHub and add the repository link here
-- [ ] Add screenshots to `docs/screenshots/` (checklist in that folder)
-- [ ] Record the short demo video (suggested flow: admin creates user + project -> PM creates/assigns task -> developer updates status/comments -> PM completes -> dashboards -> try opening another user's task URL to show the 403)
-
 ## Troubleshooting
 - *Cannot connect to MongoDB* -> make sure MongoDB is running (Compass must be able to connect with the same URI), or `docker compose up -d db`, or fix `MONGODB_URL`.
 - *Port in use* -> change `BACKEND_PORT` / `FRONTEND_PORT` (and `NEXT_PUBLIC_API_URL`, `CORS_ORIGINS`) in `.env`.
