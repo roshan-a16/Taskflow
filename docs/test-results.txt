@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/taskflow/backend
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 17 items
+
+tests/test_api.py::test_register_login_and_me PASSED                     [  5%]
+tests/test_api.py::test_login_failures_and_duplicate_registration PASSED [ 11%]
+tests/test_api.py::test_invalid_registration_input PASSED                [ 17%]
+tests/test_api.py::test_missing_and_forged_tokens_are_rejected PASSED    [ 23%]
+tests/test_api.py::test_only_admin_manages_users_and_projects PASSED     [ 29%]
+tests/test_api.py::test_project_crud_search_and_filter PASSED            [ 35%]
+tests/test_api.py::test_project_visibility_is_scoped_by_role PASSED      [ 41%]
+tests/test_api.py::test_task_crud_assignment_and_activity_history PASSED [ 47%]
+tests/test_api.py::test_cannot_assign_developer_outside_project PASSED   [ 52%]
+tests/test_api.py::test_invalid_task_input PASSED                        [ 58%]
+tests/test_api.py::test_users_cannot_access_other_users_tasks_by_changing_id PASSED [ 64%]
+tests/test_api.py::test_developer_status_workflow PASSED                 [ 70%]
+tests/test_api.py::test_task_search_filter_sort_overdue_and_pagination PASSED [ 76%]
+tests/test_api.py::test_comment_thread_between_developer_and_manager PASSED [ 82%]
+tests/test_api.py::test_dashboard_statistics_come_from_real_records PASSED [ 88%]
+tests/test_api.py::test_profile_password_change PASSED                   [ 94%]
+tests/test_api.py::test_query_filters_cannot_bypass_role_scope PASSED    [100%]
+
+=============================== warnings summary ===============================
+../../venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 17 passed, 1 warning in 0.59s =========================
