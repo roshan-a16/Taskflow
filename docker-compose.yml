@@ -1,0 +1,16 @@
+# Optional: local MongoDB matching .env.example  ->  docker compose up -d db
+# Connect Compass to mongodb://localhost:27017
+services:
+  db:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - taskflow_mongo:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  taskflow_mongo:
